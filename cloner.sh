@@ -43,4 +43,4 @@ lxc.init.cmd = /bin/bash
 EOF
 
 echo "Container $CONTAINER created."
-echo "Start it with: sudo lxc-start -n $CONTAINER -d"
+sudo lxc-start -n $CONTAINER -d
