@@ -1,0 +1,16 @@
+Would you like to use LXD clustering? (yes/no) [default=no]: 
+Do you want to configure a new storage pool? (yes/no) [default=yes]: 
+Name of the new storage pool [default=default]: biggerbtrfs
+Name of the storage backend to use (ceph, dir, powerflex, zfs, lvm, pure, btrfs) [default=zfs]: btrfs
+Create a new BTRFS pool? (yes/no) [default=yes]: no
+Name of the existing BTRFS pool or dataset: /var/lib/lxd/storage-pools/lxd-pool                
+Would you like to connect to a MAAS server? (yes/no) [default=no]: 
+Would you like to create a new local network bridge? (yes/no) [default=yes]: 
+What should the new bridge be called? [default=lxdbr0]: 
+The requested network bridge "lxdbr0" already exists. Please choose another name.
+What should the new bridge be called? [default=lxdbr0]: lxdb1
+What IPv4 address should be used? (CIDR subnet notation, “auto” or “none”) [default=auto]: 
+What IPv6 address should be used? (CIDR subnet notation, “auto” or “none”) [default=auto]: 
+Would you like the LXD server to be available over the network? (yes/no) [default=no]: 
+Would you like stale cached images to be updated automatically? (yes/no) [default=yes]: 
+Would you like a YAML "lxd init" preseed to be printed? (yes/no) [default=no]:

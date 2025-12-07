@@ -1,0 +1,20 @@
+# 1. Update package list and install support for HTTPS repos
+apt update
+apt install -y apt-transport-https ca-certificates software-properties-common wget
+
+# 2. Import Xpra’s GPG key
+wget -O /usr/share/keyrings/xpra.asc https://xpra.org/xpra.asc
+
+# 3. Add the Xpra repository for “noble” (Ubuntu 24.04 codename)
+#    Use the “stable” repo by default:
+tee /etc/apt/sources.list.d/xpra.sources << 'EOF'
+Types: deb
+URIs: https://xpra.org/
+Suites: noble
+Components: main
+Signed-By: /usr/share/keyrings/xpra.asc
+EOF
+
+# 4. Update apt and install xpra
+apt update
+apt install -y xpra
